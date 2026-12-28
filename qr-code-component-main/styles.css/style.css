@@ -6,7 +6,7 @@ body{
     margin-left: 20px;
     margin-right: 20px;
 }
-/* QR code background styling  */
+
 .QR{
     background-color: hsl(0, 0%, 100%);
     border-radius: 1rem;
@@ -19,9 +19,6 @@ body{
     
 }
 
-/* I want to learn how to make a image scale with the content of the page */
-
- /* QR code image styling */
 img.align-center{
     border-radius: 1.9rem;
     display: inline-block;
@@ -34,7 +31,7 @@ img.medium{
     height: auto;
 
 }
- /* heading element styling */
+
 h1{
  font-family: "Young Serif", serif 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
  font-weight: 700;
@@ -44,7 +41,7 @@ h1{
  text-align: center;
  color: hsl(218, 44%, 22%);
 }
-/* paragraph styling  */
+
 p{
   font-family: "Young Serif", serif 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
   font-weight: 700;
@@ -55,5 +52,3 @@ p{
   text-align: center;
   color: hsl(216, 15%, 48%);
 }
-
-
