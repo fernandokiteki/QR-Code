@@ -1,0 +1,56 @@
+/* *,
+*::before,
+*::after{
+    box-sizing: border-box;
+    display: block;
+} */
+
+body{
+    background-color: hsl(212, 45%, 89%);
+    margin-top: 100px;
+    margin-bottom: 100px;
+    margin-left: 20px;
+    margin-right: 20px;
+}
+
+.QR{
+    background-color: hsl(0, 0%, 100%);
+    border-radius: 2rem;
+    padding-top: 25px;
+    padding-bottom: 25px;
+    padding-right: 15px;
+    display: block;
+    
+}
+
+img.align-center{
+    border-radius: 2em;
+    display: block;
+    padding: 20px;
+}
+img.medium{
+    width: 300px;
+    height: 300px;
+
+}
+
+h1{
+ font-family: "Young Serif", serif;
+ font-size: 15px;
+ padding-bottom: 20px;
+ margin: 15px;
+ display: block;
+ text-align: center;
+ color: hsl(218, 44%, 22%);
+}
+
+p{
+  font-family: "Young Serif", serif;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 15px;
+  margin: 15px; 
+  display: block;
+  text-align: center;
+  color: hsl(216, 15%, 48%);
+}
